@@ -1,0 +1,105 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #ffffff;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px 20px;
+}
+
+/* Cabeçalho / logo */
+.topo {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 36px;
+}
+.logo-icone {
+  font-size: 2.4rem;
+  color: #3a4be0;
+  font-weight: bold;
+}
+.logo-texto {
+  font-size: 2.4rem;
+  letter-spacing: 10px;
+  color: #3a4be0;
+  font-weight: bold;
+}
+
+/* Card */
+.card {
+  width: 100%;
+  max-width: 360px;
+  background: linear-gradient(160deg, #131830 0%, #0a0d1f 100%);
+  border-radius: 16px;
+  padding: 30px 26px 0;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+.rotulo {
+  display: block;
+  color: #c9cde0;
+  font-size: 0.85rem;
+  margin: 18px 0 8px;
+}
+
+.campo {
+  width: 100%;
+  padding: 12px 14px;
+  background: #060814;
+  border: 1px solid #20264a;
+  border-radius: 8px;
+  color: #ffffff;
+  font-size: 0.9rem;
+  outline: none;
+}
+.campo:focus {
+  border-color: #3a4be0;
+}
+
+select.campo {
+  cursor: pointer;
+}
+
+/* Botão */
+.botao {
+  width: 100%;
+  margin: 28px 0;
+  padding: 13px;
+  background: #3a4be0;
+  color: #ffffff;
+  font-size: 0.9rem;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+.botao:hover {
+  background: #2c3ccc;
+}
+
+/* Resultado */
+.resultado {
+  margin: 0 -26px;
+  padding: 22px;
+  background: rgba(58, 75, 224, 0.12);
+  text-align: center;
+}
+.resultado.oculto {
+  display: none;
+}
+.detalhe {
+  color: #8f9bff;
+  font-size: 0.85rem;
+  margin-bottom: 6px;
+}
+.total {
+  color: #ffffff;
+  font-size: 1.8rem;
+  font-weight: bold;
+}
